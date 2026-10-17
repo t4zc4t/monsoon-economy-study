@@ -26,7 +26,7 @@ Pulses and vegetables rise about 10 to 12 months after a weak monsoon, cereals s
 
 Cereals staying flat fits the Government of India's large rice and wheat stocks. In 2023, cereal inflation kept cooling after the wheat stock limits, FCI open market sales and the rice export ban, even while overall food inflation rose. Pulses in 2015 had no such stock, inflation hit 46% in November 2015 and only fell back a year later after a buffer stock was set up and the next crop came in. These before and after comparisons can't prove the measures worked, since the government acts when prices are already high.
 
-For 2026, food and beverage inflation has risen every month this year, from 2.1% in January to 5.7% in August. Using the post-1991 estimate, a monsoon 12.6% below normal points to farm growth about 5 points lower than in a normal year (range 3.6 to 7.1). That is a rough illustration, not a forecast.
+For 2026, food and beverage inflation has risen every month this year, from 2.1% in January to 7.4% in September. Using the post-1991 estimate, a monsoon 12.6% below normal points to farm growth about 5 points lower than in a normal year (range 3.6 to 7.1). That is a rough illustration, not a forecast.
 
 ## Notebooks
 
@@ -47,7 +47,7 @@ Each monsoon is matched to the financial year it falls in (monsoon 2009 with 200
 
 ## Limits
 
-Monthly CPI only covers about 13 monsoons, so those results are rough. The policy part is before and after comparisons, not proof that a measure caused a change. Rain is the only thing being tested here, irrigation, global prices and policy all move at the same time. Some data is still provisional, and the 2026 numbers will change as September CPI (around 12 October) and Q2 GDP (end of November) come out.
+Monthly CPI only covers about 13 monsoons, so those results are rough. The policy part is before and after comparisons, not proof that a measure caused a change. Rain is the only thing being tested here, irrigation, global prices and policy all move at the same time. Some data is still provisional, and the 2026 numbers will change as later CPI releases and Q2 GDP (end of November) come out.
 
 ## Data sources
 
