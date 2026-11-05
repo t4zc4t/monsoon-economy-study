@@ -1,4 +1,4 @@
-# Monsoon and the Indian economy
+# Monsoon and the Indian Economy
 
 How much does a weak monsoon still hurt India? I wanted to check three things with official data: whether a bad monsoon lowers farm and GDP growth, whether it pushes up food prices and how fast, and what the Government of India and RBI did in recent drought years.
 
